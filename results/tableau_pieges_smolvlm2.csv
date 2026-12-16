@@ -1,0 +1,4 @@
+version,vraies acceptées (%),pièges détectés (%),pièges action (%),pièges couleur (%),pièges nombre (%),pièges sujet (%)
+16bits,95.9,61.2,100.0,76.9,57.1,40.9
+8bits,100.0,59.2,100.0,76.9,71.4,31.8
+4bits,91.8,67.3,100.0,76.9,71.4,50.0
