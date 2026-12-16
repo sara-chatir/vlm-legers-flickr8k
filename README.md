@@ -1,7 +1,7 @@
-﻿# Petits VLMs légers pour légender ou juger des images
+﻿# VLMs légers pour juger des images
 
-Projet 7 - IA générative visuelle (EMSI).
+Projet 7, option B : comparer le jugement de deux petits VLMs
+(précision normale, 8 bits, 4 bits) avec celui d'humains.
 
-Objectif : comparer deux petits modèles vision-langage (précision normale, 8 bits, 4 bits) sur Flickr8k.
-
-Option choisie : B - comparer le jugement du VLM avec celui d'humains (corrélation).
+Équipe : Mariyam Mghari et Sara Chatir
+Données : Flickr8k (500 images)
