@@ -1,0 +1,4 @@
+version,bonnes décisions (%),note correctes,note fausses,mémoire (Go),temps par test (s)
+16bits,93.0,4.38,1.0,4.09,0.12
+8bits,93.0,4.36,1.0,2.42,0.33
+4bits,89.0,4.05,1.0,1.68,0.15
