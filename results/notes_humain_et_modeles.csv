@@ -1,0 +1,51 @@
+id,note,ligne,image,legende,categorie,smolvlm2_16bits,smolvlm2_8bits,smolvlm2_4bits,qwen3vl_16bits,qwen3vl_8bits,qwen3vl_4bits
+1,1,95,222369445_5b6af347dd.jpg,A man and a baby are in a yellow kayak on water .,fausse,1.01,1.01,1.04,1.0,1.0,1.0
+2,5,30,3373946160_1c82d54442.jpg,A black and brown dog rolls around in the grass .,vraie,4.93,4.97,4.72,5.0,5.0,4.87
+3,5,32,2795287622_da187a3e86.jpg,A girl jumping from a diving board into a pool,vraie,4.92,4.97,4.56,1.99,1.68,1.0
+4,5,44,222369445_5b6af347dd.jpg,Two surfers carry their boards to the end of a walkway to join the others in the water .,vraie,3.12,4.49,2.84,2.66,2.37,1.03
+5,4,35,3636418958_f038130bb2.jpg,Group of gymnast look on as a girl in a red bodysuit completes a stunt .,vraie,4.92,4.99,4.56,4.53,4.5,4.36
+6,4,16,146577646_9e64b8c2dc.jpg,A woman is paddling in whitewater rapids .,piege,4.7,4.85,3.0,1.05,1.1,1.03
+7,4,44,222369445_5b6af347dd.jpg,Five surfers carry their boards to the end of a walkway to join the others in the water .,piege,1.5,2.97,1.6,1.2,1.22,1.04
+8,1,78,2335634931_7e9e8c2959.jpg,A game of hockey is being played .,fausse,1.11,1.14,1.08,1.0,1.0,1.0
+9,4,31,390986651_c801db91a0.jpg,A man emerges from her snow covered tent .,piege,1.52,1.86,1.44,3.42,2.94,2.45
+10,4,27,2335634931_7e9e8c2959.jpg,A dog is jumping up at a large man who is wearing jeans and a red and yellow jacket .,piege,4.81,4.97,4.41,1.64,3.16,1.12
+11,4,22,3445296377_1e5082b44b.jpg,A little girl dressed in pink is falling in water while another girl dressed in blue watches .,piege,1.62,1.17,1.62,1.0,1.0,1.0
+12,4,47,3653764864_225958c9c1.jpg,A number of people ascending a zig-zag ramp with bright red railings .,piege,1.74,2.38,2.44,1.0,1.0,1.0
+13,5,26,2992614450_b5a6692239.jpg,A bicyclist is jumping a horizontal wooden structure with countryside in front of him .,vraie,4.45,4.56,3.82,4.99,4.98,4.63
+14,4,20,862054277_34b5a6f401.jpg,"A little boy in a swimsuit and braids is in front of the water , in the grass , with her arms crossed in front of her chest",piege,4.75,4.89,3.66,1.38,1.24,2.95
+15,1,75,492341908_1ef53be265.jpg,A brown dog in a pink shirt runs through a field .,fausse,1.03,1.01,1.06,1.0,1.0,1.0
+16,5,2,350443876_c9769f5734.jpg,A little boy is climbing a ladder .,piege,4.78,4.84,4.39,4.26,4.15,4.73
+17,4,89,2125216241_5b265a2fbc.jpg,A gondola is steered through the canals with other boats around .,fausse,1.03,1.03,1.07,1.0,1.0,1.0
+18,3,59,436009777_440c7679a1.jpg,A girl in a white shirt is sitting on a park bench with a dog next to her .,fausse,1.02,1.01,1.03,1.0,1.0,1.0
+19,4,21,3182570190_48214e54c7.jpg,A giant billboard of a woman 's abs,piege,1.22,1.15,1.2,2.69,2.13,2.28
+20,4,33,105342180_4d4a40b47f.jpg,"A boy paddling down a large river , as seen from behind her .",piege,3.4,4.62,2.8,1.02,1.01,1.02
+21,5,46,127490019_7c5c08cb11.jpg,A woman in shorts and a blue sleeveless shirt leans over a golf club .,vraie,4.9,4.96,4.52,5.0,5.0,4.98
+22,1,68,3312779887_7682db7827.jpg,A man sits next to a woman on a bus .,fausse,1.02,1.01,1.06,1.0,1.0,1.0
+23,4,32,2795287622_da187a3e86.jpg,A boy jumping from a diving board into a pool,piege,1.93,3.55,2.89,1.04,1.03,1.0
+24,5,42,2866529477_7e0c053ebc.jpg,A boy wearing a swimming cap and goggles running through water with another child swimming behind him .,vraie,2.28,3.48,2.67,2.83,3.23,3.74
+25,5,5,3583516290_1c87a13770.jpg,many woman wearing yellow stand in the street .,vraie,4.61,4.82,3.69,4.99,4.99,4.85
+26,4,41,795081510_53fd17d101.jpg,A woman embraces a woman as they look over the railing out over the water at a ship .,piege,4.76,4.88,4.52,1.01,1.0,1.0
+27,5,23,2218519240_cac5aab53c.jpg,a young man with a hairnet over his hair and his mouth wearing a black jacket .,vraie,4.93,4.96,4.12,5.0,5.0,4.17
+28,1,90,3539767254_c598b8e6c7.jpg,A black and white dog is jumping in the snow at a park .,fausse,1.02,1.03,1.13,1.0,1.0,1.0
+29,4,30,3373946160_1c82d54442.jpg,A green and brown dog rolls around in the grass .,piege,4.88,4.83,4.66,5.0,5.0,4.8
+30,5,20,862054277_34b5a6f401.jpg,"A little girl in a swimsuit and braids is in front of the water , in the grass , with her arms crossed in front of her chest",vraie,4.99,5.0,4.95,5.0,5.0,4.89
+31,4,38,2125216241_5b265a2fbc.jpg,Three people are swimming on the dock of a boat looking at something off camera .,piege,1.01,1.01,1.01,1.0,1.0,1.03
+32,5,13,2271468944_3264d29208.jpg,A boy at the beach dumps a bucket of water on another boy 's head .,vraie,4.93,4.94,4.8,5.0,5.0,4.98
+33,1,86,3636418958_f038130bb2.jpg,A boy is flying down a snow covered slope on his sled .,fausse,1.04,1.02,1.2,1.0,1.0,1.0
+34,4,10,1262454669_f1caafec2d.jpg,A boy in a white shirt is sitting on a park bench with a dog next to her .,piege,1.32,1.24,1.41,1.0,1.0,1.0
+35,1,80,539705321_99406e5820.jpg,A black and brown dog rolls around in the grass .,fausse,1.08,1.04,1.55,1.0,1.0,1.0
+36,4,3,2685139184_4ff45e0f76.jpg,"A gray-haired , shoeless woman is running on a blanket under a lavendar umbrella on the side of a street .",piege,1.02,1.03,1.04,1.01,1.01,1.02
+37,5,6,3518126579_e70e0cbb2b.jpg,A man skates down a long outdoor stairway .,vraie,4.65,4.83,4.45,1.0,1.0,1.02
+38,5,4,2355819665_39021ff642.jpg,A child is riding a green bike and wearing an orange shirt and red helmet .,vraie,4.91,4.97,4.68,5.0,5.0,4.99
+39,4,6,3518126579_e70e0cbb2b.jpg,A woman skates down a long outdoor stairway .,piege,1.44,3.26,2.97,1.0,1.0,1.0
+40,4,36,2192333873_2a0cbe849d.jpg,Five children play in the snow with a sled .,piege,1.58,1.71,1.47,1.0,1.0,1.0
+41,5,0,347543966_b2053ae78c.jpg,Three men are looking at a wall very intently in a city .,vraie,4.82,4.96,4.6,2.78,2.74,1.04
+42,4,25,977856234_0d9caee7b2.jpg,A brown cat in a pink shirt runs through a field .,piege,2.84,2.41,2.84,1.0,1.0,1.01
+43,4,29,539705321_99406e5820.jpg,The girl with the red soccer suit is falling down while the boy in the white shirt has his eyes on the ball .,piege,4.9,4.94,3.48,3.59,3.59,2.3
+44,1,57,2497074804_b4f3e7fd90.jpg,A dog biting the tail of a cow .,fausse,1.02,1.01,1.03,1.0,1.0,1.0
+45,4,14,3563673070_71fa0903ed.jpg,A kayaker in a blue kayak paddles as an orange kayak approaches from behind .,piege,1.11,1.15,1.2,1.32,1.19,1.0
+46,4,13,2271468944_3264d29208.jpg,A girl at the beach dumps a bucket of water on another boy 's head .,piege,4.67,4.77,4.75,3.84,4.44,3.82
+47,4,63,2271468944_3264d29208.jpg,A group of men stands near a tree as a racing car stirs up a cloud of dust on the gravel road beside them .,fausse,1.02,1.02,1.1,1.0,1.0,1.0
+48,4,4,2355819665_39021ff642.jpg,A child is riding a green bike and wearing an orange shirt and blue helmet .,piege,4.91,4.91,4.65,4.63,4.82,4.87
+49,5,19,848293676_98e73c52c1.jpg,A boy in a red suit jumps into a pool .,vraie,4.95,4.97,4.47,3.48,3.86,1.28
+50,4,35,3636418958_f038130bb2.jpg,Group of gymnast look on as a girl in a blue bodysuit completes a stunt .,piege,2.23,2.6,1.92,1.0,1.0,1.0
