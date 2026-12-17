@@ -2,7 +2,7 @@
 
 **Projet 7, option B.** Deux petits modèles vision-langage (VLM) regardent une image, lisent une phrase et notent de 1 à 5 si la phrase décrit bien l'image. On compare leurs notes en 16, 8 et 4 bits, puis avec celles d'un humain.
 
-- **Équipe :** Sara Chatir et Mariyam Mghari
+- **Équipe :** Sara Chatir, Mariyam Mghari et Abdelkader Labrouzi
 - **Encadrant :** Pr. Mohammed El Hassouni
 - **Rapport :** [`report/rapport.pdf`](report/rapport.pdf)
 - **Présentation :** [`report/presentation.pptx`](report/presentation.pptx)
