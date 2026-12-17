@@ -1,0 +1,24 @@
+# Paramètres utilisés dans notebooks/01_preparation.ipynb
+modeles:
+  - HuggingFaceTB/SmolVLM2-2.2B-Instruct
+  - Qwen/Qwen3-VL-2B-Instruct
+
+precisions:
+  16bits: {dtype: float16}
+  8bits: {load_in_8bit: true}
+  4bits: {load_in_4bit: true, bnb_4bit_quant_type: nf4, bnb_4bit_compute_dtype: float16}
+
+gpu:
+  type: Tesla T4
+  limite_memoire_go: 12
+
+donnees:
+  jeu: adityajn105/flickr8k
+  images_selectionnees: 500
+  images_evaluees: 50
+  graine: 42
+
+jugement:
+  question: 'Does this caption correctly describe the image? Caption: "..." Answer only Yes or No.'
+  note: 1 + 4 * P(Yes) / (P(Yes) + P(No))
+  seuil_acceptation: 3

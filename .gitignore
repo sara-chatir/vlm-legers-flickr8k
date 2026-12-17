@@ -1,0 +1,4 @@
+data/flickr8k_500.csv
+__pycache__/
+.venv/
+.ipynb_checkpoints/
